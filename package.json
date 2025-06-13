@@ -1,0 +1,30 @@
+{
+  "name": "rimworld-dll-search",
+  "version": "1.0.0",
+  "description": "Tool for decompiling RimWorld DLLs and searching for harmony patchable functions",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js",
+    "decompile": "node build/index.js decompile",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js",
+    "test": "node build/autoTest.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "fuzzy": "^0.1.3",
+    "glob": "^10.3.10",
+    "cheerio": "^1.0.0-rc.12",
+    "zod": "^3.22.4",
+    "zod-to-json-schema": "^3.24.5"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.1",
+    "typescript": "^5.8.3"
+  }
+}
